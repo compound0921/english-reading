@@ -1,0 +1,134 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="适合有一点基础的复变函数与积分变换互动教程。"><title>课程目录｜复变函数与积分变换</title><link rel="stylesheet" href="style.css"><script defer src="lesson.js"></script></head><body data-chapter="0"><main class="shell"><header class="hero"><span class="tag">八章互动教程</span><h1>读到一道题，知道从哪开始</h1><p>我们的目标不是背八章公式。是看到一题，能说清<strong>先判断什么、为什么、接着怎么算</strong>。有一些基础就从第三章起步；想从头学，就从第一章开始。</p><div class="index-actions"><a class="startnow" id="resume-lesson" href="chapter-03.html">从第三章开始 →</a><a href="chapter-01.html">从第一章开始</a></div></header><div class="progress-panel requires-js"><b id="course-progress-label">已学完 0 / 8 章</b><progress id="course-progress" aria-labelledby="course-progress-label" max="8" value="0"></progress><small>使用同一个浏览器可接着学</small></div><h2 id="contents">课程目录</h2><nav class="chapter-table" aria-labelledby="contents"><a href="chapter-01.html"><span class="num">01</span><span><b>复数的开方</b><small>算出模，找齐所有方向</small></span><span class="flag" data-status="1">→</span></a><a href="chapter-02.html"><span class="num">02</span><span><b>可导与解析</b><small>分清一个点与一片邻域</small></span><span class="flag" data-status="2">→</span></a><a href="chapter-03.html"><span class="num">03</span><span><b>柯西积分</b><small>先判断奇点在圈内还是圈外</small></span><span class="flag" data-status="3">推荐起点</span></a><a href="chapter-04.html"><span class="num">04</span><span><b>级数与洛朗展开</b><small>把展开变成选择小量</small></span><span class="flag" data-status="4">→</span></a><a href="chapter-05.html"><span class="num">05</span><span><b>奇点与留数</b><small>类型看负幂，留数抓一项</small></span><span class="flag" data-status="5">→</span></a><a href="chapter-06.html"><span class="num">06</span><span><b>共形映射</b><small>先边界，再判断哪一侧</small></span><span class="flag" data-status="6">→</span></a><a href="chapter-07.html"><span class="num">07</span><span><b>傅里叶变换</b><small>从指数核推性质，不背错符号</small></span><span class="flag" data-status="7">→</span></a><a href="chapter-08.html"><span class="num">08</span><span><b>拉普拉斯变换</b><small>拆分式，逐项反变换</small></span><span class="flag" data-status="8">→</span></a></nav><details class="extra-guide"><summary>展开考场速查表与最后 10 分钟检查表</summary><h2 id="quick">时间不多，先看这里</h2>
+<p>这份讲义按课程的八章顺序编排。你有一点复变基础，可以跳过第一章的运算补课，先读
+<strong>第三章复积分 → 第四章级数 → 第五章留数 →
+第七、八章变换</strong>。这个顺序适合已有少量复变基础的读者。再回第二章复盘解析性，第六章至少要会判映射区域。</p>
+<table class="quick">
+<thead>
+<tr>
+<th>
+题目给你什么
+</th>
+<th>
+第一行先写什么
+</th>
+<th>
+最后检查
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+复数的幂、根
+</td>
+<td>
+先写成模和辐角
+</td>
+<td>
+象限对不对？开 n 次方有没有 n 个根？
+</td>
+</tr>
+<tr>
+<td>
+问某点可导、某区域解析
+</td>
+<td>
+分出 u、v，列柯西–黎曼条件
+</td>
+<td>
+问的是点还是邻域？函数在哪些地方有定义？
+</td>
+</tr>
+<tr>
+<td>
+闭曲线积分
+</td>
+<td>
+标正方向，圈出路径内奇点
+</td>
+<td>
+有奇点压在路径上吗？分母幂次减一才是导数阶数
+</td>
+</tr>
+<tr>
+<td>
+泰勒或洛朗展开
+</td>
+<td>
+令 w=z−中心，写出奇点距中心的距离
+</td>
+<td>
+用的是目标圆环里的小量吗？边界另判
+</td>
+</tr>
+<tr>
+<td>
+奇点、极点阶数、留数
+</td>
+<td>
+先化简找首个非零项，再找 w⁻¹ 系数
+</td>
+<td>
+极点阶数和留数不是同一个数
+</td>
+</tr>
+<tr>
+<td>
+把一个区域映到另一区域
+</td>
+<td>
+先映边界，再代一个内部测试点
+</td>
+<td>
+哪一侧？边界是否包含？
+</td>
+</tr>
+<tr>
+<td>
+傅里叶变换的平移、伸缩、乘 t
+</td>
+<td>
+先写正变换的核，找到原型函数的变换对
+</td>
+<td>
+指数符号、1/|a| 和 i 是否漏掉
+</td>
+</tr>
+<tr>
+<td>
+拉普拉斯逆变换、解微分方程
+</td>
+<td>
+逆变换先拆分式；解方程先抄初值
+</td>
+<td>
+是否漏初值项？收敛域要看实部
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>两个习惯最划算：</strong>
+一是把用公式的条件写在第一行，例如「极点在圈内」「先取
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mi>z</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">w=z-1</annotation></semantics></math>」；二是计算完只做一次针对性检查，例如根代回、部分分式通分、用初值代回。不要等到最后才回头检查整张卷子。</p>
+<h2 id="last">考前最后 10 分钟</h2>
+<ol type="1">
+<li><strong>不翻公式做四个判断：</strong>
+圈内还是圈外？开圆内还是圆周？有限负幂还是无限负幂？傅里叶还是拉普拉斯？</li>
+<li><strong>背两组对照：</strong>
+柯西高阶积分是「分母阶数减一」；留数是「只抓负一次项」。傅里叶乘
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+是
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mi>F</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">iF&#39;</annotation></semantics></math>；拉普拉斯乘
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+是
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>F</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">-F&#39;</annotation></semantics></math>。</li>
+<li><strong>每道计算题至少写一句条件：</strong>
+「<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+在正向曲线内」「以
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mn>0</mn></msub><annotation encoding="application/x-tex">z_0</annotation></semantics></math>
+为中心，目标环域是……」「<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>
+位于收敛域」。就算计算没做完，也留下可检查的思路。</li>
+<li><strong>自查顺序：</strong> 方向与符号 → 漏了哪个点/初值 →
+数字和阶数。不靠猜选项频率，不用盲目背题。</li>
+</ol>
+</details><footer>教程和例题仅用于学习；互动进度保存在当前浏览器。</footer></main></body></html>
